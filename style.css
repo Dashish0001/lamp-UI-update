@@ -1,0 +1,162 @@
+body{
+margin:0;
+padding:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#020617,#0f172a,#1e3a8a);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+display:flex;
+gap:80px;
+align-items:center;
+}
+
+/* LOGIN BOX */
+
+.login-box{
+background:#111827;
+padding:40px;
+width:300px;
+border-radius:15px;
+opacity:0;
+transform:scale(0.9);
+transition:0.4s;
+}
+
+.login-box h2{
+color:white;
+text-align:center;
+margin-bottom:25px;
+margin-left: 0px;
+}
+
+.login-box input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:none;
+border-radius:8px;
+background:#1f2937;
+color:white;
+outline:none;
+}
+
+.login-btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#22c55e;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+.login-btn:hover{
+background:#16a34a;
+}
+
+.forgot-password{
+display:block;
+text-align:center;
+margin-top:15px;
+color:#9ca3af;
+text-decoration:none;
+}
+
+.forgot-password:hover{
+color:white;
+}
+
+/* LAMP */
+
+.lamp{
+position:relative;
+width:120px;
+height:200px;
+}
+
+.lamp-head{
+width:120px;
+height:70px;
+background:#d1d5db;
+border-radius:60px 60px 20px 20px;
+transition:0.3s;
+}
+
+.lamp-body{
+width:10px;
+height:70px;
+background:#e5e7eb;
+margin:auto;
+}
+
+.lamp-base{
+width:80px;
+height:15px;
+background:#9ca3af;
+border-radius:10px;
+margin:auto;
+}
+.cord{
+position:absolute;
+top:70px;
+left:50px;
+width:40px;
+height:80px;
+border-left:4px solid white;
+border-bottom:4px solid white;
+border-radius:0 0 40px 40px;
+background:transparent;
+cursor:pointer;
+}
+
+/* LAMP ON */
+
+.lamp.on .lamp-head{
+background:white;
+box-shadow:0 0 80px rgba(255,255,200,0.9);
+}
+
+/* LOGIN APPEAR */
+
+.lamp.on ~ .login-box{
+opacity:1;
+transform:scale(1);
+box-shadow:0 0 40px rgba(0,255,120,0.8);
+}
+.lamp-msg{
+color:white;
+font-size:18px;
+opacity:1;
+transition:0.4s;
+}
+.lamp.on ~ .lamp-msg{
+opacity:0;
+}
+
+/* Login appear */
+
+.lamp.on ~ .login-box{
+opacity:1;
+transform:scale(1);
+box-shadow:0 0 40px rgba(0,255,120,0.8);
+}
+.cord::after{
+content:"";
+position:absolute;
+bottom:-8px;
+right:-6px;
+width:12px;
+height:12px;
+background:white;
+border-radius:50%;
+}
+.cord:hover{
+transform:rotate(10deg);
+transition:0.2s;
+}
